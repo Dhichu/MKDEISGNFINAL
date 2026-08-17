@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.mkdeisgnfinal.twa",
+      "sha256_cert_fingerprints": [
+        "29:30:A3:AD:27:B6:32:F8:C1:BC:77:25:FF:EC:53:20:FD:5B:CB:BD:7D:5B:3C:33:39:C3:CA:4B:10:8F:2A:69"
+      ]
+    }
+  }
+]
