@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#b8860b">
+<meta name="description" content="MK Jewellery - Premium Gold, Silver & Diamond Jewellery">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>MK Jewellery Template</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -57,5 +61,14 @@
 </footer>
 
 <script src="script.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js')
+      .then(reg => console.log('PWA service worker registered', reg.scope))
+      .catch(err => console.error('PWA service worker registration failed', err));
+  });
+}
+</script>
 </body>
 </html>
